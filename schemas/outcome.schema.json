@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/runsagents/route-ledger/schemas/outcome.schema.json",
+  "title": "route-ledger run outcome",
+  "description": "The operational disposition and worst observed defect for one model run.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "defect_severity"],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["accepted", "rolled_back"]
+    },
+    "defect_severity": {
+      "type": "string",
+      "enum": ["none", "minor", "major", "critical"]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "route-ledger",
+  "version": "1.0.0",
+  "description": "Local model-routing P&L ledger with quality-aware recommendations",
+  "type": "module",
+  "private": false,
+  "license": "CC0-1.0",
+  "author": "runsagents contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/runsagents/route-ledger.git"
+  },
+  "keywords": ["agents", "llm", "model-routing", "finops", "evaluation"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "demo": "node src/report.mjs fixtures/synthetic-runs.jsonl",
+    "generate-example": "node src/report.mjs fixtures/synthetic-runs.jsonl --out examples/weekly-routing-report.md"
+  }
+}
