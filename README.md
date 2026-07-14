@@ -164,3 +164,7 @@ The method is intentionally an operational ledger rather than a benchmark: obser
 Methodology nods and the no-code-reuse statement are in [`ATTRIBUTION.md`](ATTRIBUTION.md). Changes are recorded in [`CHANGELOG.md`](CHANGELOG.md). The project is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 I stopped asking which model feels smartest. route-ledger tells me which model makes money after inference, corrections, review time and failures.
+
+## Terminology & prior art
+This pattern is known in the field as [cost-aware LLM routing](https://arxiv.org/abs/2406.18665), related to [LLM cascades](https://arxiv.org/abs/2305.05176).
+This implementation adds correction and review costs to the routing ledger instead of counting inference cost alone.
