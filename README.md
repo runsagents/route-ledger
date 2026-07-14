@@ -1,4 +1,20 @@
 # route-ledger — production model-routing P&L
+
+| | |
+|---|---|
+| **Problem** | Token prices hide review corrections reruns and failures so model routing becomes expensive guesswork |
+| **Theory** | [Cost-aware LLM routing](https://arxiv.org/abs/2406.18665) chooses routes by their observed quality and cost tradeoff |
+| **This tool** | A local ledger recommends the cheapest qualified model route using full cost and outcome evidence |
+
+```mermaid
+flowchart LR
+  A[Observed run events] --> B[Task and model cohorts]
+  B --> C[Full operating cost]
+  C --> D[Expected loss proxy]
+  D --> E[Sample and quality gate]
+  E --> F[Cheapest route or no recommendation]
+```
+
 Production-stakes routing needs your own observed outcomes; this repository ships only clearly labeled synthetic demo data.
 Model routing is a P&L line, not vibes.
 
